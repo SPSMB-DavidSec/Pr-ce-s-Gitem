@@ -1,0 +1,38 @@
+<h1>Práce s Gitem</h1>
+<h2>1. Základní nastavení</h2>
+### `git config`
+
+Nastaví uživatelské jméno a e-mail, které se připojují ke všem commitům. Nastavení je potřeba provést před první prací s Gitem.
+
+Syntaxe:
+
+```bash
+git config --global user.name "Vaše Jméno"
+git config --global user.email "vasemail@example.com"
+```
+
+Příklad:
+
+```bash
+git config --global user.name "Jan Novák"
+git config --global user.email "jan.novak@example.com"
+```
+
+Upozornění: přepínač `--global` nastaví hodnoty pro všechny repozitáře daného uživatele v počítači.
+
+### `git config --global init.defaultBranch`
+
+Nastaví výchozí název větve u nově inicializovaných repozitářů. Git při `git init` může vypsat hint o výchozí větvi (`master`); hint lze ignorovat.
+
+Syntaxe:
+
+```bash
+git config --global init.defaultBranch <název>
+```
+
+Příklad:
+
+```bash
+git config --global init.defaultBranch main
+```
+<h2>2. Zakládání repozitáře a commity</h2>
